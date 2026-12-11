@@ -1,19 +1,43 @@
 
-# Python cache
+# Python
 __pycache__/
 *.py[cod]
-*.pyo
-*.pyd
-*.so
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
 
 # Virtual environments
 .venv/
 venv/
 env/
 ENV/
+.python-version
 
-# Jupyter Notebook
+# Jupyter
 .ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Model weights
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+
+# Model directory
+models/
 
 # Environment variables and secrets
 .env
@@ -21,51 +45,31 @@ ENV/
 !.env.example
 *.pem
 *.key
-secrets.json
-credentials.json
 
 # Hugging Face cache
 .cache/
-.cache/huggingface/
-huggingface_cache/
-hub/
+huggingface/
 
-# Model weights and checkpoints
-*.safetensors
-*.bin
-*.pt
-*.pth
-*.ckpt
-*.gguf
-*.h5
-*.onnx
-
-# Training outputs
+# Generated files
 outputs/
-output/
-results/
-runs/
-checkpoints/
-wandb/
 logs/
-
-# Dataset files
-data/
-datasets/
-*.csv
-*.parquet
-*.jsonl
-
-# Temporary files
 *.log
-*.tmp
-*.bak
+eval_results/
+evaluation_results/
+wandb/
+mlruns/
+checkpoints/
 
 # OS files
 .DS_Store
+._*
 Thumbs.db
-desktop.ini
+Desktop.ini
 
-# IDE settings
-.vscode/
+# IDE
 .idea/
+.vscode/
+*.code-workspace
+
+# Streamlit
+.streamlit/secrets.toml
