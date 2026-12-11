@@ -1,0 +1,71 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+credentials.json
+
+# Hugging Face cache
+.cache/
+.cache/huggingface/
+huggingface_cache/
+hub/
+
+# Model weights and checkpoints
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.h5
+*.onnx
+
+# Training outputs
+outputs/
+output/
+results/
+runs/
+checkpoints/
+wandb/
+logs/
+
+# Dataset files
+data/
+datasets/
+*.csv
+*.parquet
+*.jsonl
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.vscode/
+.idea/
